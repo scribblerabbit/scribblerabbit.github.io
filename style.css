@@ -215,6 +215,13 @@ main h2 {
 .dodgeball-art-direction {
   margin-top: 32px;
 }
+.dodgeball-ui-bible {
+  margin-top: 24px;
+}
+.dodgeball-ui-bible a {
+  color: #1677ff;
+  text-decoration: underline;
+}
 @media (max-width: 700px) {
   .dodgeball-intro {
     grid-template-columns: 1fr;
